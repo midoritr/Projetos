@@ -1,2 +1,2 @@
 # Projetos
-Projetos de estudo
+Neste repositório terá alguns projetos da faculdade ou pessoais, sendo utilizados como material de estudo para melhorar minhas habilidades.
